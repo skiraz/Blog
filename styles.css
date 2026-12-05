@@ -389,6 +389,23 @@ h1, h2, p { margin-top: 0; }
 .dialog-article h2 { margin-bottom: 15px; font-family: var(--serif); font-size: clamp(33px, 6vw, 48px); font-weight: 400; letter-spacing: -.04em; line-height: 1.16; }
 .dialog-meta { margin-bottom: 31px; color: #87897f; font-size: 10px; }
 .dialog-body p { margin-bottom: 18px; color: #555a51; font-family: var(--serif); font-size: 16px; line-height: 1.9; }
+.dialog-body h1, .dialog-body h2, .dialog-body h3, .dialog-body h4, .dialog-body h5, .dialog-body h6 {
+  margin: 28px 0 12px;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-weight: 400;
+}
+.dialog-body h1 { font-size: 30px; }
+.dialog-body h2 { font-size: 25px; }
+.dialog-body h3, .dialog-body h4, .dialog-body h5, .dialog-body h6 { font-size: 20px; }
+.dialog-body ul, .dialog-body ol { margin: 0 0 20px; padding-left: 24px; color: #555a51; font-family: var(--serif); font-size: 16px; line-height: 1.9; }
+.dialog-body blockquote { margin: 24px 0; padding: 2px 0 2px 18px; border-left: 2px solid #aeb9a5; color: #596552; font-family: var(--serif); font-style: italic; }
+.dialog-body blockquote p { margin-bottom: 0; }
+.dialog-body a { color: var(--green-dark); text-decoration: underline; text-underline-offset: 3px; }
+.dialog-body code { padding: 2px 5px; background: #ecece5; font-family: Consolas, monospace; font-size: .86em; }
+.dialog-body pre { overflow-x: auto; margin: 20px 0; padding: 16px; background: #ecece5; }
+.dialog-body pre code { padding: 0; background: transparent; }
+.dialog-body hr { margin: 26px 0; border: 0; border-top: 1px solid var(--line); }
 .article-signoff { margin-top: 34px; color: #656b60; font-size: 12px; line-height: 1.8; }
 .article-signoff em { font-family: var(--serif); font-size: 15px; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
